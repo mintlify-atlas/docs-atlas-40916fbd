@@ -1,0 +1,290 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "Three.js",
+  "projectDescription": "JavaScript 3D library for creating and rendering 3D graphics in the browser using WebGL and WebGPU.",
+  "theme": "palm",
+  "primaryColor": "#040404",
+  "lightColor": "#7c7c7c",
+  "darkColor": "#c6c6c6",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/scene-graph",
+              "concepts/rendering",
+              "concepts/cameras",
+              "concepts/lights",
+              "concepts/materials",
+              "concepts/geometries",
+              "concepts/textures",
+              "concepts/animation"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/creating-scenes",
+              "guides/working-with-materials",
+              "guides/loading-models",
+              "guides/animations",
+              "guides/post-processing",
+              "guides/webgpu",
+              "guides/webxr"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/basic-scene",
+              "examples/custom-geometry",
+              "examples/materials-showcase",
+              "examples/loading-gltf",
+              "examples/animation-system"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core",
+            "pages": [
+              "api/core/object3d",
+              "api/core/buffer-geometry",
+              "api/core/raycaster",
+              "api/core/clock",
+              "api/core/event-dispatcher"
+            ]
+          },
+          {
+            "group": "Renderers",
+            "pages": [
+              "api/renderers/webgl-renderer",
+              "api/renderers/webgpu-renderer",
+              "api/renderers/render-target"
+            ]
+          },
+          {
+            "group": "Scenes",
+            "pages": [
+              "api/scenes/scene",
+              "api/scenes/fog"
+            ]
+          },
+          {
+            "group": "Cameras",
+            "pages": [
+              "api/cameras/perspective-camera",
+              "api/cameras/orthographic-camera",
+              "api/cameras/camera"
+            ]
+          },
+          {
+            "group": "Lights",
+            "pages": [
+              "api/lights/ambient-light",
+              "api/lights/directional-light",
+              "api/lights/point-light",
+              "api/lights/spot-light",
+              "api/lights/hemisphere-light",
+              "api/lights/rectarea-light"
+            ]
+          },
+          {
+            "group": "Materials",
+            "pages": [
+              "api/materials/material",
+              "api/materials/mesh-basic-material",
+              "api/materials/mesh-standard-material",
+              "api/materials/mesh-physical-material",
+              "api/materials/shader-material"
+            ]
+          },
+          {
+            "group": "Geometries",
+            "pages": [
+              "api/geometries/box-geometry",
+              "api/geometries/sphere-geometry",
+              "api/geometries/plane-geometry",
+              "api/geometries/cylinder-geometry",
+              "api/geometries/buffer-geometry"
+            ]
+          },
+          {
+            "group": "Objects",
+            "pages": [
+              "api/objects/mesh",
+              "api/objects/group",
+              "api/objects/line",
+              "api/objects/points",
+              "api/objects/sprite"
+            ]
+          },
+          {
+            "group": "Textures",
+            "pages": [
+              "api/textures/texture",
+              "api/textures/canvas-texture",
+              "api/textures/video-texture",
+              "api/textures/data-texture",
+              "api/textures/cube-texture"
+            ]
+          },
+          {
+            "group": "Loaders",
+            "pages": [
+              "api/loaders/texture-loader",
+              "api/loaders/object-loader",
+              "api/loaders/file-loader",
+              "api/loaders/loading-manager"
+            ]
+          },
+          {
+            "group": "Animation",
+            "pages": [
+              "api/animation/animation-mixer",
+              "api/animation/animation-clip",
+              "api/animation/animation-action",
+              "api/animation/keyframe-track"
+            ]
+          },
+          {
+            "group": "Math",
+            "pages": [
+              "api/math/vector2",
+              "api/math/vector3",
+              "api/math/vector4",
+              "api/math/matrix3",
+              "api/math/matrix4",
+              "api/math/quaternion",
+              "api/math/euler",
+              "api/math/color"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Addons",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "addons/introduction"
+            ]
+          },
+          {
+            "group": "Controls",
+            "pages": [
+              "addons/controls/orbit-controls",
+              "addons/controls/transform-controls",
+              "addons/controls/pointer-lock-controls"
+            ]
+          },
+          {
+            "group": "Loaders",
+            "pages": [
+              "addons/loaders/gltf-loader",
+              "addons/loaders/fbx-loader",
+              "addons/loaders/obj-loader",
+              "addons/loaders/draco-loader"
+            ]
+          },
+          {
+            "group": "Post-processing",
+            "pages": [
+              "addons/postprocessing/effect-composer",
+              "addons/postprocessing/render-pass",
+              "addons/postprocessing/bloom-pass",
+              "addons/postprocessing/ssao-pass"
+            ]
+          },
+          {
+            "group": "Helpers",
+            "pages": [
+              "addons/helpers/camera-helper",
+              "addons/helpers/axes-helper",
+              "addons/helpers/grid-helper"
+            ]
+          },
+          {
+            "group": "Exporters",
+            "pages": [
+              "addons/exporters/gltf-exporter",
+              "addons/exporters/obj-exporter",
+              "addons/exporters/stl-exporter"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Migration",
+        "groups": [
+          {
+            "group": "Migration Guides",
+            "pages": [
+              "migration/overview",
+              "migration/latest-changes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "WebGL and WebGPU rendering engines",
+    "Comprehensive scene graph with cameras, lights, and objects",
+    "Rich material system with PBR support",
+    "Built-in geometries and custom geometry support",
+    "Animation system with keyframe tracks",
+    "Extensive addon ecosystem for controls, loaders, and effects",
+    "WebXR support for VR and AR experiences",
+    "Post-processing effects and custom shaders",
+    "Math utilities for 3D transformations"
+  ],
+  "publicApiSurface": [
+    "WebGLRenderer",
+    "WebGPURenderer",
+    "Scene",
+    "PerspectiveCamera",
+    "OrthographicCamera",
+    "Mesh",
+    "BoxGeometry",
+    "SphereGeometry",
+    "MeshBasicMaterial",
+    "MeshStandardMaterial",
+    "MeshPhysicalMaterial",
+    "Texture",
+    "TextureLoader",
+    "AmbientLight",
+    "DirectionalLight",
+    "PointLight",
+    "SpotLight",
+    "AnimationMixer",
+    "AnimationClip",
+    "Vector2",
+    "Vector3",
+    "Matrix4",
+    "Quaternion",
+    "Color",
+    "Raycaster",
+    "Group",
+    "Object3D",
+    "BufferGeometry",
+    "GLTFLoader",
+    "OrbitControls",
+    "EffectComposer"
+  ]
+}
